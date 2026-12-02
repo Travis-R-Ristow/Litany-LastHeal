@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: LastHeal
+## Notes: Shows the healing spell you most recently cast, so you don't cast the same heal twice in a row.
+## Author: Travis
+## Version: 1.0.0
+## SavedVariablesPerCharacter: LastHealDB
+## AllowLoadGameType: forever
+## ExcludeLoadGameType: standard, classic
+
+Heals.lua
+Display.lua
+Core.lua
